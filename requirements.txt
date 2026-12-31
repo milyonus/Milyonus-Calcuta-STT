@@ -1,0 +1,13 @@
+# Temel (ses_kanali, soz_sonu_olcum ses yardımcıları, stt_egitim ses/artırma yardımcıları)
+numpy
+
+# GPU / Whisper / CTranslate2 (yaziya_dok ve stt_hizli için isteğe bağlı)
+# torch
+# transformers
+# ctranslate2
+# CUDA 13 ortamlarında CTranslate2 için ek CUDA 12 kitaplıkları (isteğe bağlı):
+# nvidia-cublas-cu12
+# nvidia-cudnn-cu12
+
+# Test (standart kütüphane unittest kullanılır; yukarıdaki numpy yeterlidir.
+# G.711 karşılaştırma testi için sistemde ffmpeg bulunması isteğe bağlıdır.)

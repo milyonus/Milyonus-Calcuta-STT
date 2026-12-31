@@ -1,0 +1,11 @@
+Milyonus-Calcuta
+Copyright 2026 MilyonusLAB INC
+
+Bu paket aşağıdaki üçüncü kişi dosyasını içerir:
+
+== Değerlendirme ve test yardımcıları ==
+
+FreyaTTS (char_vocab.json -> shared/eval_sets/freya_char_vocab.json) - Apache-2.0 - Copyright 2026 Freya Voice AI
+https://github.com/freyavoiceai/FreyaTTS (commit 146d36c)
+Değiştirilmeden kopyalandı. Lisans metni: shared/eval_sets/freya_LICENSE.txt
+Yalnızca testte ve shared/turkish_text.py içindeki karakter kümesi eşleştirmesinde kullanılır.

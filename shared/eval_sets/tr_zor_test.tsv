@@ -1,0 +1,95 @@
+id	kategori	metin	beklenen_okunus
+sayi_01	sayi	Toplantıya 25 kişi katıldı.	Toplantıya yirmi beş kişi katıldı.
+sayi_02	sayi	Şirketin 2026 yılı cirosu 1.250.000 lira oldu.	Şirketin iki bin yirmi altı yılı cirosu bir milyon iki yüz elli bin lira oldu.
+sayi_03	sayi	Oran 3,5 puan yükseldi.	Oran üç virgül beş puan yükseldi.
+sayi_04	sayi	Hava sıcaklığı -5 dereceye düştü.	Hava sıcaklığı eksi beş dereceye düştü.
+sayi_05	sayi	Maç 2-1 bitti.	Maç iki bir bitti.
+sayi_06	sayi	Kalan ürün sayısı 7.	Kalan ürün sayısı yedi.
+ek_01	ek_uyumu	Ekip 2023'te kuruldu ve 4'e bölündü.	Ekip iki bin yirmi üçte kuruldu ve dörde bölündü.
+ek_02	ek_uyumu	Bu teknoloji 1990'larda yoktu.	Bu teknoloji bin dokuz yüz doksanlarda yoktu.
+ek_03	ek_uyumu	Fiyat 100 TL'ye çıktı.	Fiyat yüz liraya çıktı.
+ek_04	ek_uyumu	Bu, 3'üncü denememiz.	Bu, üçüncü denememiz.
+ek_05	ek_uyumu	Belgeyi 6'ya kadar gönder.	Belgeyi altıya kadar gönder.
+tarih_01	tarih	Lansman 17.12.2026 tarihinde yapılacak.	Lansman on yedi Aralık iki bin yirmi altı tarihinde yapılacak.
+tarih_02	tarih	Sözleşme 01/03/2027'de başlıyor.	Sözleşme bir Mart iki bin yirmi yedide başlıyor.
+tarih_03	tarih	Kampanya 20.01.2027'ye kadar geçerli ve %10 indirim sağlıyor.	Kampanya yirmi Ocak iki bin yirmi yediye kadar geçerli ve yüzde on indirim sağlıyor.
+saat_01	saat	Toplantı saat 14:30'da başlayacak.	Toplantı saat on dört otuzda başlayacak.
+saat_02	saat	Servis 09:05'te kalkıyor.	Servis dokuz sıfır beşte kalkıyor.
+saat_03	saat	Mağaza saat 12:00'de kapanıyor.	Mağaza saat on ikide kapanıyor.
+para_01	para	Ürünün fiyatı 1.250,50 TL.	Ürünün fiyatı bin iki yüz elli lira elli kuruş.
+para_02	para	Abonelik aylık $9,99.	Abonelik aylık dokuz dolar doksan dokuz sent.
+para_03	para	Bütçe 2.500 € olarak belirlendi.	Bütçe iki bin beş yüz avro olarak belirlendi.
+yuzde_01	yuzde	Satışlar %15 arttı.	Satışlar yüzde on beş arttı.
+yuzde_02	yuzde	Kullanıcıların %40'ı mobil cihaz kullanıyor.	Kullanıcıların yüzde kırkı mobil cihaz kullanıyor.
+sira_01	sira_sayi	Ekip 3. çeyrekte hedefini aştı.	Ekip üçüncü çeyrekte hedefini aştı.
+sira_02	sira_sayi	Şirket 21. yüzyılın teknolojilerine yatırım yapıyor.	Şirket yirmi birinci yüzyılın teknolojilerine yatırım yapıyor.
+sira_03	sira_sayi	Sıralamada 2. olduk.	Sıralamada ikinci olduk.
+kisaltma_01	kisaltma	Toplantıya Dr. Ayşe Yılmaz katılacak.	Toplantıya doktor Ayşe Yılmaz katılacak.
+kisaltma_02	kisaltma	Raporlar, sunumlar vb. belgeler hazır.	Raporlar, sunumlar ve benzeri belgeler hazır.
+kisaltma_03	kisaltma	Yeni yasa TBMM'de görüşüldü.	Yeni yasa te be me mede görüşüldü.
+kisaltma_04	kisaltma	Fatura KDV dahil hazırlandı.	Fatura ke de ve dahil hazırlandı.
+kisaltma_05	kisaltma	Ürün ABD'de satışa çıktı.	Ürün a be dede satışa çıktı.
+birim_01	birim	Depo 12 km uzaklıkta.	Depo on iki kilometre uzaklıkta.
+birim_02	birim	Dosya boyutu 250 MB'ı geçmemeli.	Dosya boyutu iki yüz elli megabaytı geçmemeli.
+yabanci_01	yabanci_terim	Modeli fine-tune ettikten sonra API üzerinden sunacağız.	Modeli fayn tyun ettikten sonra ey pi ay üzerinden sunacağız.
+yabanci_02	yabanci_terim	Yeni sürümü GitHub'a yükledik.	Yeni sürümü githaba yükledik.
+yabanci_03	yabanci_terim	Sunumu e-posta ile paylaştım.	Sunumu e-posta ile paylaştım.
+sapka_01	sapka	Bu yıl kâr marjımız arttı.	Bu yıl kâr marjımız arttı.
+sapka_02	sapka	Hâlâ dönüş yapmadılar.	Hâlâ dönüş yapmadılar.
+sapka_03	sapka	Halam yarın geliyor, kar yağacakmış.	Halam yarın geliyor, kar yağacakmış.
+soru_01	soru	Bu sistemi ne zaman canlıya alıyoruz?	Bu sistemi ne zaman canlıya alıyoruz?
+soru_02	soru	Raporu gönderdin mi?	Raporu gönderdin mi?
+soru_03	soru	Toplantı yarın mı, öbür gün mü?	Toplantı yarın mı, öbür gün mü?
+ozel_ad_01	ozel_ad	Ankara'dan İstanbul'a, oradan da İzmir'e geçtik.	Ankara'dan İstanbul'a, oradan da İzmir'e geçtik.
+ozel_ad_02	ozel_ad	Toplantı Milyonus ofisinde yapılacak.	Toplantı Milyonus ofisinde yapılacak.
+buyuk_harf_01	buyuk_harf	DİKKAT, KAPILAR KAPANIYOR.	dikkat, kapılar kapanıyor.
+unlem_01	unlem	Harika, bu sonuç gerçekten çok iyi!	Harika, bu sonuç gerçekten çok iyi!
+alan_01	alan	Müşteri temsilcimize bağlanmak için lütfen hatta kalın.	Müşteri temsilcimize bağlanmak için lütfen hatta kalın.
+alan_02	alan	Siparişiniz 3 iş günü içinde kargoya verilecektir.	Siparişiniz üç iş günü içinde kargoya verilecektir.
+uzun_01	uzun	Yapay zekâ destekli ses teknolojileri, müşteri hizmetlerinden eğitime kadar pek çok alanda insanların bilgiye daha hızlı ve daha erişilebilir bir şekilde ulaşmasını sağlayan önemli bir dönüşümün parçası hâline geliyor.	Yapay zekâ destekli ses teknolojileri, müşteri hizmetlerinden eğitime kadar pek çok alanda insanların bilgiye daha hızlı ve daha erişilebilir bir şekilde ulaşmasını sağlayan önemli bir dönüşümün parçası hâline geliyor.
+tekerleme_01	tekerleme	Şu köşe yaz köşesi, şu köşe kış köşesi, ortada su şişesi.	Şu köşe yaz köşesi, şu köşe kış köşesi, ortada su şişesi.
+tekerleme_02	tekerleme	Bir berber bir berbere bre berber gel beraber bir berber dükkânı açalım demiş.	Bir berber bir berbere bre berber gel beraber bir berber dükkânı açalım demiş.
+tekerleme_03	tekerleme	Kartal kalkar dal sarkar, dal sarkar kartal kalkar.	Kartal kalkar dal sarkar, dal sarkar kartal kalkar.
+telefon_01	telefon	Beni 0570 123 45 67 numarasından arayın.	Beni sıfır beş yüz yetmiş, yüz yirmi üç, kırk beş, altmış yedi numarasından arayın.
+telefon_02	telefon	Numaram +90 571 204 08 00.	Numaram artı doksan, beş yüz yetmiş bir, iki yüz dört, sıfır sekiz, sıfır sıfır.
+telefon_03	telefon	Santralimiz (0212) 000 12 34.	Santralimiz sıfır iki yüz on iki, sıfır sıfır sıfır, on iki, otuz dört.
+telefon_04	telefon	Destek hattı 0850 000 0 123'tür.	Destek hattı sıfır sekiz yüz elli, sıfır sıfır sıfır, sıfır, yüz yirmi üçtür.
+telefon_05	telefon	Bize 444 0 000'dan ulaşın.	Bize dört yüz kırk dört, sıfır, sıfır sıfır sıfırdan ulaşın.
+iban_01	iban	IBAN: TR00 9999 9012 3456 7890 1234 56.	iban: te re sıfır sıfır, doksan dokuz doksan dokuz, doksan on iki, otuz dört elli altı, yetmiş sekiz doksan, on iki otuz dört, elli altı.
+iban_02	iban	IBAN'ınızı tekrar eder misiniz?	ibanınızı tekrar eder misiniz?
+iban_03	iban	Ödemeyi TR009999901234567890123456 hesabına yapın.	Ödemeyi te re sıfır sıfır, doksan dokuz doksan dokuz, doksan on iki, otuz dört elli altı, yetmiş sekiz doksan, on iki otuz dört, elli altı hesabına yapın.
+kod_01	kod	Sipariş kodunuz AB12345678.	Sipariş kodunuz a be, on iki, otuz dört, elli altı, yetmiş sekiz.
+kod_02	kod	KT-2057 takip numarası geçersiz.	ke te, yirmi, elli yedi takip numarası geçersiz.
+kod_03	kod	Kaydınız SK040506'ya bağlandı.	Kaydınız se ke, sıfır dört, sıfır beş, sıfır altıya bağlandı.
+adres_01	adres	Yakamoz Cad. No: 12 D: 5 Kat 3.	Yakamoz caddesi numara on iki daire beş Kat üç.
+adres_02	adres	1453. Sk. No: 8/A, 34710.	bin dört yüz elli üçüncü sokak numara sekiz A, otuz dört bin yedi yüz on.
+adres_03	adres	Çınar Mh. Lale Blv. No:27/4	Çınar mahallesi Lale bulvarı numara yirmi yedi bölü dört
+plaka_01	plaka	34 ABC 123 plakalı araç kapıda.	otuz dört, a be ce, yüz yirmi üç plakalı araç kapıda.
+plaka_02	plaka	Araç 06 AB 1234'tü.	Araç sıfır altı, a be, on iki otuz dörttü.
+plaka_03	plaka	Kurye 35 A 12345 plakayla geldi.	Kurye otuz beş, a, on iki otuz dört beş plakayla geldi.
+eposta_01	eposta	Adresim destek@example.com.	Adresim destek et example nokta kom.
+eposta_02	eposta	Faturayı hasan_tekin@example.org'a gönderin.	Faturayı hasan alt çizgi tekin et example nokta orga gönderin.
+eposta_03	eposta	www.ornek.com.tr adresini ziyaret edin.	ve ve ve nokta ornek nokta kom nokta te re adresini ziyaret edin.
+aralik_01	aralik	Şubemiz 09:00-18:00 açık.	Şubemiz dokuzdan on sekize kadar açık.
+aralik_02	aralik	Çalışma saatlerimiz 09:00-18:00 arasıdır.	Çalışma saatlerimiz dokuz ile on sekiz arasıdır.
+aralik_03	aralik	Kampanya 01.02.2027-05.02.2027 geçerli.	Kampanya bir Şubat iki bin yirmi yediden beş Şubat iki bin yirmi yediye kadar geçerli.
+aralik_04	aralik	Teslimat 5-10 gün sürer.	Teslimat beş on gün sürer.
+rakam_rakam_01	rakam_rakam	Kartın son 4 hanesi 1234.	Kartın son dört hanesi bir iki üç dört.
+rakam_rakam_02	rakam_rakam	Şifreniz 048213, kimseyle paylaşmayın.	Şifreniz sıfır dört sekiz iki bir üç, kimseyle paylaşmayın.
+rakam_rakam_03	rakam_rakam	Gelen kod 730 418, doğru mu?	Gelen kod yedi üç sıfır dört bir sekiz, doğru mu?
+rakam_rakam_04	rakam_rakam	Kimlik numaram 10000000147.	Kimlik numaram bir sıfır sıfır sıfır sıfır sıfır sıfır sıfır bir dört yedi.
+kisaltma_06	kisaltma	Fenerbahçe vs. Galatasaray maçı bu akşam.	Fenerbahçe versus Galatasaray maçı bu akşam.
+kisaltma_07	kisaltma	Elma vs. armut aldım.	Elma vesaire armut aldım.
+kisaltma_08	kisaltma	Kalem, Defter vs. Sonra eve döndük.	Kalem, Defter vesaire. Sonra eve döndük.
+para_04	para	Borcunuz 15 bin TL'ye ulaştı.	Borcunuz on beş bin liraya ulaştı.
+para_05	para	Ciro 2,5 milyon TL oldu.	Ciro iki virgül beş milyon lira oldu.
+para_06	para	Hesabınızda 100 bin USD var.	Hesabınızda yüz bin dolar var.
+para_07	para	Bakiyeniz -20 TL görünüyor.	Bakiyeniz eksi yirmi lira görünüyor.
+birim_03	birim	Dışarısı -5°C.	Dışarısı eksi beş derece.
+birim_04	birim	Paketinizde 1.5 GB kaldı.	Paketinizde bir virgül beş gigabayt kaldı.
+birim_05	birim	Ev 100 m², hız sınırı 50 km/s.	Ev yüz metrekare, hız sınırı elli kilometre bölü saat.
+sira_04	sira_sayi	Faturanızın 2. Taksit tutarı ödendi.	Faturanızın ikinci Taksit tutarı ödendi.
+sira_05	sira_sayi	Kitap 2. Dünya Savaşı hakkında.	Kitap ikinci Dünya Savaşı hakkında.
+saat_04	saat	Kurye 14.30'da gelecek.	Kurye on dört otuzda gelecek.
+aralik_05	aralik	Şubemiz 09:00-18:00'de açık.	Şubemiz dokuz on sekizde açık.
+kod_04	kod	Tarifeniz 5G destekliyor, A4 formu yeterli.	Tarifeniz beş ge destekliyor, a dört formu yeterli.
